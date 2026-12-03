@@ -55,6 +55,7 @@ while True:
 
 # PRIMEIRO JOGO
 print("\nVoce ira para o seu primeiro jogo!")
+
 print("Minuto 54 - O jogo esta empatado, voce tem a chance de fazer o gol da vitoria.")
 
 chute = int(input("Digite 1 para chutar ou 2 para passar a bola: "))
